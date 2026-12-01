@@ -1,0 +1,45 @@
+{
+  "name": "rulerot",
+  "version": "0.1.0",
+  "description": "Find the parts of CLAUDE.md, AGENTS.md and your docs that describe code which has since moved or changed.",
+  "type": "module",
+  "bin": {
+    "rulerot": "bin/rulerot.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.3"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "agents-md",
+    "documentation",
+    "docs",
+    "drift",
+    "stale",
+    "lint",
+    "git"
+  ],
+  "license": "MIT",
+  "author": "sololobo221",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sololobo221/rulerot.git"
+  },
+  "homepage": "https://github.com/sololobo221/rulerot#readme",
+  "bugs": {
+    "url": "https://github.com/sololobo221/rulerot/issues"
+  }
+}
